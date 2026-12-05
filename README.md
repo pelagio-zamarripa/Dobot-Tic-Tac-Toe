@@ -14,6 +14,23 @@ The objective was to design and implement an automated Tic-Tac-Toe game using th
 
 The system allows a human player to compete against a robotic arm that automatically selects and places O pieces on a physical playing board using a suction cup.
 
+
+## Project Gallery
+
+The following images showcase the different development and testing stages of our automated robotic system.
+
+| Detection Testing | X and O Recognition |
+| :---: | :---: |
+| ![Detection](Detection.png) | ![Object Detection](Object%20Detection.png) |
+| Initial computer vision testing | Recognition and classification of game pieces |
+
+| Coordinate Calibration | User Interface |
+| :---: | :---: |
+| ![Calibration](Calibration.png) | ![User Interface](UI%20Preview.png) |
+| Physical board coordinate calibration | Interactive gameplay interface |
+
+---
+
 ## Key Features
 
 - Computer vision and object detection
